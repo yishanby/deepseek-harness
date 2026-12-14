@@ -177,6 +177,7 @@
     { "path": "./packages/client/ui-settings-web-search" },
     { "path": "./packages/client/ui-user-questions/tsconfig.client.json" },
     { "path": "./packages/client/ui-trajectory/tsconfig.client.json" },
+    { "path": "./packages/client/ui-full-trajectory" },
     { "path": "./packages/account/deepseek-chat-import/tsconfig.client.json" },
     { "path": "./packages/experimental/session-auto-resume/tsconfig.client.json" },
     { "path": "./packages/session-query/session-log-export/tsconfig.client.json" },

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Full trajectory view",
+    "description": "Adds a Full trajectory tab beside Chat and Trajectory to inspect the complete Turn → Step agent loop from live and historical session events, including system prompt and context deltas, available tools, model reasoning and output, tool calls and results, and latency, token, and cache-hit statistics with search and type filtering."
+  }
+}
